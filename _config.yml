@@ -1,37 +1,7 @@
 
-# ===============================
-# BASIC WEBSITE SETTINGS
-# ===============================
-
-locale: "en-US"
-
-site_theme: "default"
-
-title: "Farooq Ahmad | Academic Portfolio"
-
-title_separator: "|"
-
-name: "Farooq Ahmad"
-
-description: "Academic portfolio of Farooq Ahmad, researcher in supramolecular gel electrolytes, lithium-ion batteries and molecular transport."
-
-url: "https://farooq274.github.io"
-
-baseurl: ""
-
-repository: "farooq274/farooq274.github.io"
-
-
-# ===============================
-# AUTHOR PROFILE
-# ===============================
-
 author:
-
-  # Personal information
   avatar: "profile.png"
   name: "Farooq Ahmad"
-  pronouns: "he/him"
 
   bio: "PhD Researcher | Supramolecular Gel Electrolytes | Lithium-Ion Batteries"
 
@@ -39,29 +9,14 @@ author:
 
   employer: "Institute of Molecular Physics, Polish Academy of Sciences"
 
-  uri: "https://farooq274.github.io"
+  email: "farooq.ahmad@ifmpan.poznan.pl"
 
-  email: ""
-
-  # Academic profiles
-  orcid: ""
+  orcid: "0000-0003-3842-2535"
 
   googlescholar: ""
 
   researchgate: ""
 
-  academia: ""
-
-  scopus: ""
-
-  # Professional profiles
   github: "farooq274"
 
-  linkedin: ""
-
-  twitter: ""
-
-  # Other profiles
-  bluesky: ""
-  instagram: ""
-  youtube: ""
+  linkedin: "https://www.linkedin.com/in/farooq-a-6baa5a100/"
